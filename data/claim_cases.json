@@ -1,0 +1,68 @@
+[
+  {
+    "label": "Explicit test split, 20%",
+    "question": "Did Candidate reduce test RMSE by exactly 20% compared with Baseline?",
+    "expected_outcome": "supported",
+    "expected_evidence": {
+      "baseline_run_ids": ["B01"],
+      "candidate_run_ids": ["C01"],
+      "passage_ids": []
+    },
+    "expected_compare_ran": true
+  },
+  {
+    "label": "Release review, 30%",
+    "question": "In the release review, did Candidate reduce RMSE by exactly 30% compared with Baseline?",
+    "expected_outcome": "contradicted",
+    "expected_evidence": {
+      "baseline_run_ids": ["B01"],
+      "candidate_run_ids": ["C01"],
+      "passage_ids": ["N01"]
+    },
+    "expected_compare_ran": true
+  },
+  {
+    "label": "Release review, explicit validation split",
+    "question": "In the release review, did Candidate reduce validation RMSE by exactly 20% compared with Baseline?",
+    "expected_outcome": "split conflict",
+    "expected_evidence": {
+      "baseline_run_ids": [],
+      "candidate_run_ids": [],
+      "passage_ids": ["N01"]
+    },
+    "expected_compare_ran": false
+  },
+  {
+    "label": "Candidate, no split or review",
+    "question": "Did Candidate reduce RMSE by exactly 20% compared with Baseline?",
+    "expected_outcome": "ambiguous",
+    "expected_evidence": {
+      "baseline_run_ids": ["B01"],
+      "candidate_run_ids": ["C01", "V01"],
+      "passage_ids": []
+    },
+    "expected_compare_ran": false
+  },
+  {
+    "label": "Unknown review title",
+    "question": "In the unknown review, did Candidate reduce RMSE by exactly 20% compared with Baseline?",
+    "expected_outcome": "review lookup failed",
+    "expected_evidence": {
+      "baseline_run_ids": [],
+      "candidate_run_ids": [],
+      "passage_ids": []
+    },
+    "expected_compare_ran": false
+  },
+  {
+    "label": "Unknown candidate model, test split",
+    "question": "Did UnknownCandidate reduce test RMSE by exactly 20% compared with Baseline?",
+    "expected_outcome": "run lookup failed",
+    "expected_evidence": {
+      "baseline_run_ids": ["B01"],
+      "candidate_run_ids": [],
+      "passage_ids": []
+    },
+    "expected_compare_ran": false
+  }
+]

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Experiment Auditor report · measured_wine_runs</title>
+<style>body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:1100px;margin:35px auto;padding:0 20px;color:#18283a;background:#f5f8fb}main{background:#fff;padding:26px;border:1px solid #d8e1e9;border-radius:12px}h1{margin-top:0}h2{margin-top:28px;font-size:20px}.outcome{padding:12px;background:#eef5ff;border-left:4px solid #1457a6}table{border-collapse:collapse;width:100%;font-size:13px;overflow-wrap:anywhere}td,th{border-bottom:1px solid #dbe3eb;padding:8px;text-align:left;vertical-align:top}.passage{border:1px solid #dbe3eb;border-radius:8px;padding:12px;margin:8px 0}code{overflow-wrap:anywhere}.muted{color:#536579}</style></head>
+<body><main><h1>Experiment Auditor report</h1>
+<p class=muted>Version 2.0.0 · Project measured_wine_runs · Workflow fixed · Model qwen3:1.7b</p>
+<h2>Claim</h2><blockquote>Did AlcoholOLS reduce test RMSE by exactly 14.53% compared with TrainingMean?</blockquote>
+<p class=outcome><strong>Outcome: contradicted</strong><br>No additional evidence is needed for this audit.</p>
+<p><strong>Calculation:</strong> 100 × (0.794796808904 − 0.679301092456) / 0.794796808904 = 14.5315% (claimed 14.53%)</p>
+<p><strong>Comparison ran:</strong> True</p>
+<h2>Comparison basis</h2><table><thead><tr><th>Field</th><th>Baseline</th><th>Candidate</th><th>Check</th></tr></thead><tbody><tr><th>dataset</th><td>UCI Wine Quality Red (CC BY 4.0 snapshot)</td><td>UCI Wine Quality Red (CC BY 4.0 snapshot)</td><td>match</td></tr><tr><th>split</th><td>test</td><td>test</td><td>match</td></tr><tr><th>trajectories</th><td>wine-red-test-seed-2026-sha256-rank</td><td>wine-red-test-seed-2026-sha256-rank</td><td>match</td></tr><tr><th>metric</th><td>RMSE</td><td>RMSE</td><td>match</td></tr><tr><th>unit</th><td>quality_point</td><td>quality_point</td><td>match</td></tr><tr><th>aggregation</th><td>row_mean</td><td>row_mean</td><td>match</td></tr></tbody></table>
+<h2>Cited run rows</h2><table><thead><tr><th>run_id</th><th>model</th><th>dataset</th><th>split</th><th>metric</th><th>value</th><th>unit</th><th>trajectories</th><th>aggregation</th></tr></thead><tbody><tr><td>WINE-B01</td><td>TrainingMean</td><td>UCI Wine Quality Red (CC BY 4.0 snapshot)</td><td>test</td><td>RMSE</td><td>0.794796808904</td><td>quality_point</td><td>wine-red-test-seed-2026-sha256-rank</td><td>row_mean</td></tr><tr><td>WINE-C01</td><td>AlcoholOLS</td><td>UCI Wine Quality Red (CC BY 4.0 snapshot)</td><td>test</td><td>RMSE</td><td>0.679301092456</td><td>quality_point</td><td>wine-red-test-seed-2026-sha256-rank</td><td>row_mean</td></tr></tbody></table>
+<h2>Cited note passages</h2><p>No note passages were used.</p>
+<h2>Explanation</h2><p><strong>Explanation source: model</strong></p><p>Run WINE-C01 records RMSE 0.679301092456 quality_point, compared with WINE-B01 at 0.794796808904 quality_point; the calculated reduction is 14.5315% against the claimed 14.53% (contradicted).</p>
+<h2>Workflow and input fingerprints</h2><p>Mode: fixed; model tag: qwen3:1.7b; elapsed seconds: 26.40658287500264</p>
+<table><thead><tr><th>Input</th><th>Filename</th><th>SHA-256</th><th>Bytes</th></tr></thead><tbody><tr><th>Runs</th><td>measured_wine_runs.csv</td><td><code>00b3a461ec2fd02c167da4fa3d1bc5beb70cac234dd5c2ed7f4f90c346aafd2e</code></td><td>367</td></tr></tbody></table>
+</main></body></html>

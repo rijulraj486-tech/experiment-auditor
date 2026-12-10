@@ -1,0 +1,3 @@
+run_id,model,dataset,split,trajectories,metric,unit,aggregation,value
+RUN001,ExampleBaseline,ExampleStudy,test,group-a;group-b;group-c,RMSE,m,group_mean,10
+RUN002,ExampleCandidate,ExampleStudy,test,group-a;group-b;group-c,RMSE,m,group_mean,8

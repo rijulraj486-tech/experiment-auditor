@@ -1,0 +1,34 @@
+{
+  "dataset": "UCI Wine Quality, red wine subset",
+  "citation": "Cortez et al. (2009), UCI Machine Learning Repository, DOI 10.24432/C56S3T",
+  "license": "CC BY 4.0",
+  "dataset_file": "data/uci_wine_quality/winequality-red.csv",
+  "dataset_sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+  "rows": 1599,
+  "feature": "alcohol",
+  "target": "quality",
+  "seed": 2026,
+  "split_method": "Rank row indices by SHA256(ASCII(f'{seed}:{index}')); first round(n*0.20) rows are test; remainder are train.",
+  "test_fraction": 0.2,
+  "train_rows": 1279,
+  "test_rows": 320,
+  "models": {
+    "TrainingMean": "Predict the arithmetic mean quality in the training partition for every test row.",
+    "AlcoholOLS": "Fit a univariate ordinary least-squares line with intercept using training alcohol values only."
+  },
+  "rmse_records_rounded_to_decimal_places": 12,
+  "rmse": {
+    "TrainingMean": "0.794796808904",
+    "AlcoholOLS": "0.679301092456"
+  },
+  "raw_reduction_from_recorded_rmse_percent": "14.53147712146265273148626174",
+  "claim_percent_rounded_half_up_to_2_decimal_places": "14.53",
+  "claim": "Did AlcoholOLS reduce test RMSE by exactly 14.53% compared with TrainingMean?",
+  "exact_verdict_from_recorded_rmse": "contradicted",
+  "rounding_policy": "The audit compares the 12-decimal RMSE records using exact Decimal cross-multiplication. The claim uses the raw reduction rounded HALF_UP to 2 decimals, so it is contradicted unless that rounded value is exactly equal to the recorded ratio. The displayed rounded value is not an exact percentage.",
+  "generated_files": [
+    "measured_wine_runs.csv",
+    "measured_wine_claim.txt"
+  ],
+  "reproduction_command": "python3 scripts/reproduce_wine_example.py"
+}

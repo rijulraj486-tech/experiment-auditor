@@ -1,0 +1,8 @@
+[
+  {"passage_id":"HN01","title":"Helio Release Review","text":"For the synthetic HelioMini experiment, the release review evaluates the test split.","split":"test"},
+  {"passage_id":"HN02","title":"Helio Tuning Review","text":"For the synthetic HelioMini experiment, the tuning review evaluates the validation split.","split":"validation"},
+  {"passage_id":"RN01","title":"River Release Review","text":"For the synthetic RiverToy experiment, the release review evaluates the test split.","split":"test"},
+  {"passage_id":"RN02","title":"River Tuning Review","text":"For the synthetic RiverToy experiment, the tuning review evaluates the validation split.","split":"validation"},
+  {"passage_id":"ON01","title":"Orbit Release Review","text":"For the synthetic OrbitToy experiment, the release review evaluates the test split.","split":"test"},
+  {"passage_id":"ON02","title":"Orbit Tuning Review","text":"For the synthetic OrbitToy experiment, the tuning review evaluates the validation split.","split":"validation"}
+]

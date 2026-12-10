@@ -1,0 +1,8 @@
+[
+  {
+    "passage_id": "NOTE001",
+    "title": "Example Release Review",
+    "text": "For ExampleStudy, the release review evaluates the test split.",
+    "split": "test"
+  }
+]

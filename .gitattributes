@@ -1,0 +1,5 @@
+*.pdf binary
+docs/project-report/Experiment_Auditor_Technical_Report.md whitespace=-blank-at-eol
+data/measured_wine_runs.csv -text
+data/uci_wine_quality/winequality-red.csv -text
+data/uci_wine_quality/winequality.names -text whitespace=-blank-at-eol

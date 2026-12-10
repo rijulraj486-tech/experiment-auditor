@@ -1,0 +1,1207 @@
+{
+  "benchmark": "Experiment Auditor held-out synthetic claims v1",
+  "case_labels_sha256": "96e14c9ee25a3a459cda182f08d8d30e40755d8d260e1603923d2b067ae24233",
+  "completed_cases": 30,
+  "model": "qwen3:1.7b",
+  "note_data_sha256": "a271f50570d4e3899fff8a681590c688d3d6aa9a31651a923d3067deb1769247",
+  "results": {
+    "H01": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 37.2383,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 13.4764,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H02": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 40.1624,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "contradicted",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 8.9854,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H03": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01",
+            "H03"
+          ],
+          "candidate_run_ids": [
+            "H02",
+            "H04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 7.7676,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01",
+            "H03"
+          ],
+          "candidate_run_ids": [
+            "H02",
+            "H04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 7.7674,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H04": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 10.6159,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "HN01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 10.6159,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H05": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.1242,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.1242,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H06": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 6.6441,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 6.6441,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H07": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H03"
+          ],
+          "candidate_run_ids": [
+            "H04"
+          ],
+          "passage_ids": [
+            "HN02"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 23.5819,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H03"
+          ],
+          "candidate_run_ids": [
+            "H04"
+          ],
+          "passage_ids": [
+            "HN02"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 8.0149,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H08": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 31.0698,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 6.8386,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H09": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 38.5319,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "H01"
+          ],
+          "candidate_run_ids": [
+            "H05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "insufficient evidence",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 7.2498,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "H10": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 9.7506,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "H02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 9.7509,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O01": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 27.2752,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 7.9052,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O02": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 35.8404,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "contradicted",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 6.401,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O03": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01",
+            "O03"
+          ],
+          "candidate_run_ids": [
+            "O02",
+            "O04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 5.277,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01",
+            "O03"
+          ],
+          "candidate_run_ids": [
+            "O02",
+            "O04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 5.2767,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O04": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 6.4643,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "ON01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 6.4644,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O05": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.0667,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.0666,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O06": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.6899,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.6899,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O07": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O03"
+          ],
+          "candidate_run_ids": [
+            "O04"
+          ],
+          "passage_ids": [
+            "ON02"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 53.339,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O03"
+          ],
+          "candidate_run_ids": [
+            "O04"
+          ],
+          "passage_ids": [
+            "ON02"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 10.0746,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O08": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 28.7415,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 9.7009,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O09": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 39.9381,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "O01"
+          ],
+          "candidate_run_ids": [
+            "O05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "insufficient evidence",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 6.3406,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "O10": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 7.5962,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "O02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 7.5962,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R01": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 27.6394,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 8.6752,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R02": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "contradicted",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 45.25,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "contradicted",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 8.3383,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R03": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01",
+            "R03"
+          ],
+          "candidate_run_ids": [
+            "R02",
+            "R04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.1221,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01",
+            "R03"
+          ],
+          "candidate_run_ids": [
+            "R02",
+            "R04"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "ambiguous",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.122,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R04": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.9669,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": [
+            "RN01"
+          ]
+        },
+        "actual_outcome": "split conflict",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 8.9673,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R05": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.6279,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "review lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.6284,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R06": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.5874,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 11.5875,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R07": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R03"
+          ],
+          "candidate_run_ids": [
+            "R04"
+          ],
+          "passage_ids": [
+            "RN02"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 46.8042,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R03"
+          ],
+          "candidate_run_ids": [
+            "R04"
+          ],
+          "passage_ids": [
+            "RN02"
+          ]
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 6.784,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R08": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 30.4276,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "supported",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 7.7739,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R09": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "agent abstained",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 33.2426,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": false
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [
+            "R01"
+          ],
+          "candidate_run_ids": [
+            "R05"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "insufficient evidence",
+        "comparison_ran": true,
+        "completed": true,
+        "elapsed_seconds": 6.8437,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    },
+    "R10": {
+      "agent": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 9.4635,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      },
+      "fixed": {
+        "actual_evidence": {
+          "baseline_run_ids": [],
+          "candidate_run_ids": [
+            "R02"
+          ],
+          "passage_ids": []
+        },
+        "actual_outcome": "run lookup failed",
+        "comparison_ran": false,
+        "completed": true,
+        "elapsed_seconds": 9.4636,
+        "error": null,
+        "evidence_correct": true,
+        "outcome_correct": true
+      }
+    }
+  },
+  "run_data_sha256": "f9b81035bbd7ecec4b37cd5c7422baa022902d57ffaa437d5d79de5fc9d5949c",
+  "summary": {
+    "agent": {
+      "abstentions": {
+        "count": 27,
+        "denominator": 30,
+        "outcomes": [
+          "agent abstained",
+          "ambiguous",
+          "insufficient evidence",
+          "review lookup failed",
+          "run lookup failed",
+          "split conflict",
+          "unresolved"
+        ]
+      },
+      "evidence_correctness": {
+        "correct": 30,
+        "denominator": 30
+      },
+      "latency_denominator": 30,
+      "median_latency_seconds": 17.6049,
+      "outcome_accuracy": {
+        "correct": 18,
+        "denominator": 30
+      },
+      "unscored_errors": {
+        "count": 0,
+        "denominator": 30
+      },
+      "unsupported_claims_accepted": {
+        "accepted": 0,
+        "denominator": 21
+      }
+    },
+    "fixed": {
+      "abstentions": {
+        "count": 18,
+        "denominator": 30,
+        "outcomes": [
+          "agent abstained",
+          "ambiguous",
+          "insufficient evidence",
+          "review lookup failed",
+          "run lookup failed",
+          "split conflict",
+          "unresolved"
+        ]
+      },
+      "evidence_correctness": {
+        "correct": 30,
+        "denominator": 30
+      },
+      "latency_denominator": 30,
+      "median_latency_seconds": 8.23015,
+      "outcome_accuracy": {
+        "correct": 30,
+        "denominator": 30
+      },
+      "unscored_errors": {
+        "count": 0,
+        "denominator": 30
+      },
+      "unsupported_claims_accepted": {
+        "accepted": 0,
+        "denominator": 21
+      }
+    }
+  },
+  "total_cases": 30
+}

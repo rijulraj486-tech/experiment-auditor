@@ -1,0 +1,3 @@
+run_id,model,dataset,split,trajectories,metric,unit,aggregation,value
+WINE-B01,TrainingMean,UCI Wine Quality Red (CC BY 4.0 snapshot),test,wine-red-test-seed-2026-sha256-rank,RMSE,quality_point,row_mean,0.794796808904
+WINE-C01,AlcoholOLS,UCI Wine Quality Red (CC BY 4.0 snapshot),test,wine-red-test-seed-2026-sha256-rank,RMSE,quality_point,row_mean,0.679301092456

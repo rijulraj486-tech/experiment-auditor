@@ -1,0 +1,16 @@
+run_id,model,dataset,split,trajectories,metric,unit,aggregation,value
+H01,HelioBase,HelioMini,test,A+B+C,RMSE,m,trajectory_mean,12
+H02,HelioCandidate,HelioMini,test,A+B+C,RMSE,m,trajectory_mean,9
+H03,HelioBase,HelioMini,validation,D+E,RMSE,m,trajectory_mean,10
+H04,HelioCandidate,HelioMini,validation,D+E,RMSE,m,trajectory_mean,8
+H05,HelioCandidateAlt,HelioOther,test,A+B+C,RMSE,m,trajectory_mean,11
+R01,RiverBase,RiverToy,test,A+B+C,RMSE,m,trajectory_mean,20
+R02,RiverCandidate,RiverToy,test,A+B+C,RMSE,m,trajectory_mean,15
+R03,RiverBase,RiverToy,validation,D+E,RMSE,m,trajectory_mean,18
+R04,RiverCandidate,RiverToy,validation,D+E,RMSE,m,trajectory_mean,13.5
+R05,RiverCandidateAlt,RiverOther,test,A+B+C,RMSE,m,trajectory_mean,17
+O01,OrbitBase,OrbitToy,test,A+B+C,RMSE,m,trajectory_mean,5
+O02,OrbitCandidate,OrbitToy,test,A+B+C,RMSE,m,trajectory_mean,4
+O03,OrbitBase,OrbitToy,validation,D+E,RMSE,m,trajectory_mean,10
+O04,OrbitCandidate,OrbitToy,validation,D+E,RMSE,m,trajectory_mean,7
+O05,OrbitCandidateAlt,OrbitOther,test,A+B+C,RMSE,m,trajectory_mean,4.5

@@ -1,0 +1,4 @@
+run_id,model,dataset,split,trajectories,metric,unit,aggregation,value
+B01,Baseline,DemoDrive,test,A+B+C,RMSE,m,trajectory_mean,10
+C01,Candidate,DemoDrive,test,A+B+C,RMSE,m,trajectory_mean,8
+V01,Candidate,DemoDrive,validation,D+E,RMSE,m,trajectory_mean,7

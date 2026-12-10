@@ -1,0 +1,133 @@
+{
+  "report_schema_version": 2,
+  "application_version": "2.0.0",
+  "created_at_utc": "2026-12-06T12:01:52+00:00",
+  "project": {
+    "id": "cli-import",
+    "name": "measured_wine_runs"
+  },
+  "original_claim": "Did AlcoholOLS reduce test RMSE by exactly 14.53% compared with TrainingMean?",
+  "outcome": "contradicted",
+  "resolution_status": "resolved",
+  "next_step": "No additional evidence is needed for this audit.",
+  "claim_fields": {
+    "baseline_model": "TrainingMean",
+    "candidate_model": "AlcoholOLS",
+    "claimed_percentage": "14.53",
+    "split_named_by_user": "test",
+    "review_title": null,
+    "effective_split": "test",
+    "split_source": "user"
+  },
+  "calculation": {
+    "performed": true,
+    "expression": "100 × (0.794796808904 − 0.679301092456) / 0.794796808904 = 14.5315% (claimed 14.53%)",
+    "detail": "100 × (0.794796808904 − 0.679301092456) / 0.794796808904 = 14.5315% (claimed 14.53%)"
+  },
+  "comparison_ran": true,
+  "comparison_basis": {
+    "dataset": {
+      "baseline": "UCI Wine Quality Red (CC BY 4.0 snapshot)",
+      "candidate": "UCI Wine Quality Red (CC BY 4.0 snapshot)",
+      "matches": true
+    },
+    "split": {
+      "baseline": "test",
+      "candidate": "test",
+      "matches": true
+    },
+    "trajectories": {
+      "baseline": "wine-red-test-seed-2026-sha256-rank",
+      "candidate": "wine-red-test-seed-2026-sha256-rank",
+      "matches": true
+    },
+    "metric": {
+      "baseline": "RMSE",
+      "candidate": "RMSE",
+      "matches": true
+    },
+    "unit": {
+      "baseline": "quality_point",
+      "candidate": "quality_point",
+      "matches": true
+    },
+    "aggregation": {
+      "baseline": "row_mean",
+      "candidate": "row_mean",
+      "matches": true
+    }
+  },
+  "cited_run_rows": [
+    {
+      "run_id": "WINE-B01",
+      "model": "TrainingMean",
+      "dataset": "UCI Wine Quality Red (CC BY 4.0 snapshot)",
+      "split": "test",
+      "trajectories": "wine-red-test-seed-2026-sha256-rank",
+      "metric": "RMSE",
+      "unit": "quality_point",
+      "aggregation": "row_mean",
+      "value": "0.794796808904"
+    },
+    {
+      "run_id": "WINE-C01",
+      "model": "AlcoholOLS",
+      "dataset": "UCI Wine Quality Red (CC BY 4.0 snapshot)",
+      "split": "test",
+      "trajectories": "wine-red-test-seed-2026-sha256-rank",
+      "metric": "RMSE",
+      "unit": "quality_point",
+      "aggregation": "row_mean",
+      "value": "0.679301092456"
+    }
+  ],
+  "cited_note_passages": [],
+  "workflow": {
+    "mode": "fixed",
+    "model_tag": "qwen3:1.7b",
+    "model_roles": [
+      "claim extraction",
+      "explanation"
+    ]
+  },
+  "tool_trace": [
+    {
+      "action": "compare",
+      "input": {
+        "baseline_run_id": "WINE-B01",
+        "candidate_run_id": "WINE-C01",
+        "claimed_percentage": "14.53"
+      },
+      "output": {
+        "verdict": "contradicted",
+        "requested_runs": [
+          "WINE-B01",
+          "WINE-C01"
+        ],
+        "evidence": [
+          "WINE-B01",
+          "WINE-C01"
+        ],
+        "detail": "100 × (0.794796808904 − 0.679301092456) / 0.794796808904 = 14.5315% (claimed 14.53%)"
+      }
+    }
+  ],
+  "agent_action_trace": [
+    "compare"
+  ],
+  "explanation": {
+    "source": "model",
+    "is_fallback": false,
+    "text": "Run WINE-C01 records RMSE 0.679301092456 quality_point, compared with WINE-B01 at 0.794796808904 quality_point; the calculated reduction is 14.5315% against the claimed 14.53% (contradicted).",
+    "reason": null
+  },
+  "input_fingerprints": {
+    "runs": {
+      "filename": "measured_wine_runs.csv",
+      "sha256": "00b3a461ec2fd02c167da4fa3d1bc5beb70cac234dd5c2ed7f4f90c346aafd2e",
+      "bytes": 367
+    },
+    "notes": null
+  },
+  "elapsed_seconds": 26.40658287500264
+}

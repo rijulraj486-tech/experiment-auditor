@@ -1,0 +1,39 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# macOS metadata
+.DS_Store
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.ppk
+*.key
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+secrets/
+.secrets/
+
+# Local model weights
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Private user data and audit exports
+uploads/
+user_uploads/
+private_uploads/
+audit_exports/
+private_audit_exports/
